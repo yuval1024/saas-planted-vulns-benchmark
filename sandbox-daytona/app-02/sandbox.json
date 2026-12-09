@@ -1,0 +1,8 @@
+{
+  "port": 9090,
+  "health": "/health",
+  "start": "cd /etc/linkding && ./bootstrap.sh > /tmp/app.log 2>&1",
+  "log": "/tmp/app.log",
+  "seed": "cd /etc/linkding && python manage.py shell < /opt/bench/seed.py",
+  "py": "/etc/linkding/.venv/bin/python"
+}

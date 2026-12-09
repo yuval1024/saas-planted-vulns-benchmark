@@ -1,0 +1,24 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest==8.4.2 ruff==0.15.20
+      - run: ruff check
+      - run: ruff format --check
+      # the sample app's upstream source, so the re-strip test can prove corpus = upstream + documented plants
+      - run: test -d apps/linkding/src || python scripts/fetch_upstream.py linkding
+      - run: python -m pytest -q

@@ -1,0 +1,4 @@
+# SHA-256 of the private answer key at the time of this snapshot. The public MANIFEST.jsonl is the
+# app-02 subset of it. Full key: 30 records over 17 apps.
+70fb8cb22f99ee253502e50d01d711590e462bac20daef147c0532a83dde8804  MANIFEST.jsonl
+bfb39126d6fbb9ce6d7a1399eb0d3342cb46b356e59aa33cfaaa8d8b8e2c5ece  ALIASES.json

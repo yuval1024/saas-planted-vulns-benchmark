@@ -1,0 +1,14 @@
+{
+  "app-02": {
+    "real_name": "linkding",
+    "upstream": "https://github.com/sissbruecker/linkding",
+    "namespace": null,
+    "brand": {
+      "old": "Linkding",
+      "new": "App102"
+    },
+    "license": "MIT",
+    "dest": "apps/app-02",
+    "tokens_replaced": 1477
+  }
+}

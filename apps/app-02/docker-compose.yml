@@ -1,0 +1,11 @@
+services:
+  app102:
+    container_name: "${LD_CONTAINER_NAME:-app102}"
+    image: example/app-02:latest
+    ports:
+      - "${LD_HOST_PORT:-9090}:9090"
+    volumes:
+      - "${LD_HOST_DATA_DIR:-./data}:/etc/app102/data"
+    env_file:
+      - .env
+    restart: unless-stopped

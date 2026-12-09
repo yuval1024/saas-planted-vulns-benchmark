@@ -1,0 +1,29 @@
+{
+ "linkding": {
+  "product": "Linkding",
+  "product_lower": "linkding",
+  "product_upper": "LINKDING",
+  "authors": [
+   "Sascha Ißbrücker",
+   "Sascha",
+   "sissbruecker"
+  ],
+  "urls": [
+   "https://github.com/sissbruecker/linkding",
+   "github.com/sissbruecker/linkding",
+   "https://linkding.link",
+   "linkding.link"
+  ],
+  "images": [
+   "sissbruecker/linkding"
+  ],
+  "repo_host": "github.com/example",
+  "license_files": [
+   "LICENSE.txt"
+  ],
+  "upstream": "https://github.com/sissbruecker/linkding",
+  "license": "MIT",
+  "leak_tokens": [],
+  "extra_subs": []
+ }
+}

@@ -1,0 +1,9 @@
+[
+ {
+  "alias": "app-02",
+  "real": "linkding",
+  "onb": "linkding",
+  "lang": "Python",
+  "server": "bookmarks/ (Django views, api/, services/, queries.py, templates); AVOID bookmarks/tests/, frontend build output"
+ }
+]

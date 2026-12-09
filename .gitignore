@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+/.venv/
+/venv/
+# upstream source fetched by scripts/fetch_upstream.py
+/apps/*/src/
+# staged sandbox build contexts
+/sandbox-daytona/*/app/
+/scanset/

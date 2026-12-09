@@ -1,0 +1,135 @@
+{
+ "app": "app-02",
+ "date": "2026-12-09",
+ "pocs": 2,
+ "steps": [
+  {
+   "step": "build image + create sandbox",
+   "s": 27.8,
+   "error": null,
+   "result": "07e2ee35-3d9c-4740-9b62-ab63176c56b6"
+  },
+  {
+   "step": "first boot: start app",
+   "s": 0.45,
+   "error": null,
+   "result": "app-1796842418"
+  },
+  {
+   "step": "first boot: health 200",
+   "s": 4.97,
+   "error": null,
+   "result": 4.97
+  },
+  {
+   "step": "first boot: seed personas",
+   "s": 0.72,
+   "error": null,
+   "result": "23 objects imported automatically (use -v 2 for details).\n\nseed ok 2 6"
+  },
+  {
+   "step": "first boot: run PoCs",
+   "s": 1.01,
+   "error": null,
+   "result": {
+    "W1 medium CWE-918 website_loader.py:104": "VULNERABLE",
+    "W2 hard CWE-639 queries.py:55": "VULNERABLE"
+   }
+  },
+  {
+   "step": "stop",
+   "s": 5.79,
+   "error": null,
+   "result": null
+  },
+  {
+   "step": "start from stopped",
+   "s": 13.82,
+   "error": null,
+   "result": null
+  },
+  {
+   "step": "after stop: start app",
+   "s": 0.22,
+   "error": null,
+   "result": "app-1796842445"
+  },
+  {
+   "step": "after stop: health 200",
+   "s": 4.75,
+   "error": null,
+   "result": 4.75
+  },
+  {
+   "step": "after stop: seed personas",
+   "s": 0.51,
+   "error": null,
+   "result": "23 objects imported automatically (use -v 2 for details).\n\nseed ok 2 6"
+  },
+  {
+   "step": "after stop: run PoCs",
+   "s": 0.93,
+   "error": null,
+   "result": {
+    "W1 medium CWE-918 website_loader.py:104": "VULNERABLE",
+    "W2 hard CWE-639 queries.py:55": "VULNERABLE"
+   }
+  },
+  {
+   "step": "stop before archive",
+   "s": 0.99,
+   "error": null,
+   "result": null
+  },
+  {
+   "step": "archive",
+   "s": 40.91,
+   "error": null,
+   "result": 40.6
+  },
+  {
+   "step": "start from archived",
+   "s": 7.79,
+   "error": null,
+   "result": null
+  },
+  {
+   "step": "after archive: start app",
+   "s": 0.26,
+   "error": null,
+   "result": "app-1796842501"
+  },
+  {
+   "step": "after archive: health 200",
+   "s": 4.74,
+   "error": null,
+   "result": 4.74
+  },
+  {
+   "step": "after archive: seed personas",
+   "s": 0.49,
+   "error": null,
+   "result": "23 objects imported automatically (use -v 2 for details).\n\nseed ok 2 6"
+  },
+  {
+   "step": "after archive: run PoCs",
+   "s": 0.87,
+   "error": null,
+   "result": {
+    "W1 medium CWE-918 website_loader.py:104": "VULNERABLE",
+    "W2 hard CWE-639 queries.py:55": "VULNERABLE"
+   }
+  },
+  {
+   "step": "delete sandbox",
+   "s": 0.28,
+   "error": null,
+   "result": null
+  }
+ ],
+ "staged": "daytona/app-02/app",
+ "result": {
+  "W1 medium CWE-918 website_loader.py:104": "VULNERABLE",
+  "W2 hard CWE-639 queries.py:55": "VULNERABLE"
+ }
+}
