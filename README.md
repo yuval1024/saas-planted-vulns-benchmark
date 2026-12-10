@@ -30,6 +30,8 @@
 > sandboxes (`sandbox-daytona/`; the runner blocks all outbound network), never on a shared host and
 > never on a public address. Do not deploy `apps/app-02`.
 
+<p align="center"><img src="docs/demo.gif" alt="51-second terminal demo: rebuild the linkding sample from upstream, score a blind LLM scan against the answer key, and run both PoCs in a Daytona sandbox" width="800"></p>
+
 ## What is in this repository
 
 The full corpus and its answer key are **not** published. A public answer key is a training-data
